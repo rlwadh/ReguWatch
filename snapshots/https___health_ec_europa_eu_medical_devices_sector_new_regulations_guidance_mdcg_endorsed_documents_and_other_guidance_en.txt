@@ -706,7 +706,7 @@ person responsible for regulatory compliance
 December 2023
 Post-Market Surveillance and Vigilance (PMSV)
 PMSV reporting forms
-(Update 7 May 2026)
+(Update 7 December 2026)
 Reference
 Title
 Publication
@@ -878,6 +878,10 @@ January 2018
 
 Latest updates
 
+News article, News announcement
+7 December 2026
+New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027
+1 min read
 News announcement
 26 November 2026
 New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)
@@ -889,10 +893,6 @@ Watch it back! Webinar on pilot coordinated assessment for medical devices
 News announcement
 11 November 2026
 EU-Singapore: Working arrangement signed for greater collaboration on public health
-1 min read
-News announcement
-3 November 2026
-New guidance document MDCG 2026-6 on Guidance on clinical evidence for orphan IVDs
 1 min read
 See all
 
