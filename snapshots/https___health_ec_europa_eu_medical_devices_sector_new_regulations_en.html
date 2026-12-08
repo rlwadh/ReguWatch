@@ -27,81 +27,84 @@
 <script type="application/json">{"service":"preview","position":"before"}</script>
 <script type="application/ld+json">{
     "@context": "https:\/\/schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
         {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-                "@id": "https:\/\/health.ec.europa.eu\/index_en",
-                "name": "Home"
-            }
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                        "@id": "https:\/\/health.ec.europa.eu\/index_en",
+                        "name": "Home"
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                        "@id": "https:\/\/health.ec.europa.eu\/medical-devices-new-regulations_en",
+                        "name": "Medical Devices - New regulations"
+                    }
+                }
+            ]
         },
         {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-                "@id": "https:\/\/health.ec.europa.eu\/medical-devices-new-regulations_en",
-                "name": "Medical Devices - New regulations"
-            }
+            "@type": "CreativeWork",
+            "name": "Medical Devices - New regulations",
+            "description": "Medical Devices - New regulations",
+            "url": "https:\/\/health.ec.europa.eu\/medical-devices-new-regulations",
+            "about": [
+                {
+                    "@type": "DefinedTerm",
+                    "name": "medical device",
+                    "inDefinedTermSet": {
+                        "@type": "DefinedTermSet",
+                        "name": "Digital Europa Thesaurus",
+                        "alternateName": "DET",
+                        "url": "http:\/\/publications.europa.eu\/resource\/dataset\/det",
+                        "description": "Multilingual thesaurus for digital Europe covering EU policy areas.",
+                        "publisher": {
+                            "@type": "GovernmentOrganization",
+                            "name": "Publications Office of the European Union",
+                            "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
+                        }
+                    },
+                    "@id": "http:\/\/data.europa.eu\/uxp\/3844"
+                }
+            ],
+            "publisher": [
+                {
+                    "@type": [
+                        "GovernmentOrganization",
+                        "DefinedTerm"
+                    ],
+                    "identifier": {
+                        "@type": "PropertyValue",
+                        "propertyID": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
+                        "value": "SANTE",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
+                    },
+                    "name": "Directorate-General for Health and Food Safety",
+                    "alternateName": "DG Health and Food Safety",
+                    "inDefinedTermSet": {
+                        "@type": "DefinedTermSet",
+                        "name": "Corporate body",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
+                        "description": "Authority table for EU corporate bodies and organizations",
+                        "publisher": {
+                            "@type": "GovernmentOrganization",
+                            "name": "Publications Office of the European Union",
+                            "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
+                        }
+                    },
+                    "@id": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
+                }
+            ],
+            "datePublished": "2021-12-07T14:39:13+01:00",
+            "dateModified": "2021-12-08T16:08:13+01:00"
         }
     ]
-}</script>
-<script type="application/ld+json">{
-    "@context": "https:\/\/schema.org",
-    "@type": "CreativeWork",
-    "name": "Medical Devices - New regulations",
-    "description": "Medical Devices - New regulations",
-    "url": "https:\/\/health.ec.europa.eu\/medical-devices-new-regulations",
-    "about": [
-        {
-            "@type": "DefinedTerm",
-            "name": "medical device",
-            "inDefinedTermSet": {
-                "@type": "DefinedTermSet",
-                "name": "Digital Europa Thesaurus",
-                "alternateName": "DET",
-                "url": "http:\/\/publications.europa.eu\/resource\/dataset\/det",
-                "description": "Multilingual thesaurus for digital Europe covering EU policy areas.",
-                "publisher": {
-                    "@type": "GovernmentOrganization",
-                    "name": "Publications Office of the European Union",
-                    "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
-                }
-            },
-            "@id": "http:\/\/data.europa.eu\/uxp\/3844"
-        }
-    ],
-    "publisher": [
-        {
-            "@type": [
-                "GovernmentOrganization",
-                "DefinedTerm"
-            ],
-            "identifier": {
-                "@type": "PropertyValue",
-                "propertyID": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
-                "value": "SANTE",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
-            },
-            "name": "Directorate-General for Health and Food Safety",
-            "alternateName": "DG Health and Food Safety",
-            "inDefinedTermSet": {
-                "@type": "DefinedTermSet",
-                "name": "Corporate body",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
-                "description": "Authority table for EU corporate bodies and organizations",
-                "publisher": {
-                    "@type": "GovernmentOrganization",
-                    "name": "Publications Office of the European Union",
-                    "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
-                }
-            },
-            "@id": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
-        }
-    ],
-    "datePublished": "2021-12-07T14:39:13+01:00",
-    "dateModified": "2021-12-08T16:08:13+01:00"
 }</script>
 <link rel="icon" href="/themes/contrib/oe_theme/images/favicons/ec/favicon.ico" type="image/vnd.microsoft.icon" />
 <link rel="alternate" hreflang="en" href="https://health.ec.europa.eu/medical-devices-new-regulations_en" />
@@ -110,11 +113,11 @@
 
     <title>Medical Devices - New regulations - Public Health - European Commission</title>
     <link rel="stylesheet" media="all" href="/sites/default/files/css/css_-KiP1qPjVSogCRlWSccAchajg07zYfv0UZBSWZl_Lns.css?delta=0&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="all" href="/sites/default/files/css/css_PWC0ot6ta3cSqYourWYd7HYftQnPztPeu842RMbzVHg.css?delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="print" href="/sites/default/files/css/css_1xgeiFOq9ka3_dBASU83afdD_U_7L4ZFUv1-0oQZKqs.css?delta=2&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="all" href="/sites/default/files/css/css_tOAFFFU1CCc62KA4vTNdGLSzsWxn71E8Fb4sC3X1MAk.css?delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="print" href="/sites/default/files/css/css_FwCh1sVpHfMMQyB7z7Cs1KTmeWNwHRNaBvsqTGEu3DU.css?delta=4&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="all" href="/sites/default/files/css/css_PaWnGSS3WerEGgGpQbV4rfZMr9pEGRezqwN1JEIDVhY.css?delta=5&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_G7imOt_FKESwtuKDLvk_CVnfGd9PvGZG_sa-YGNhKhI.css?delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_8s3z89BiykG-lUiDXOD92e-l5ZMt4oJRM3_MzaV4Ulc.css?delta=2&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_YsRTyRj1zXc6vnYRYdmf8x2Wg3UVGObkyooRoWtYhjs.css?delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_ZMvhniLSNzKPcOpHXw6RY119eNxWCLBoXhrvwmORun8.css?delta=4&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_Be1Tbt0tOLiYL52KZXnEWwOEk4auHWp23Xb9mxX-NYI.css?delta=5&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
 <link rel="stylesheet" media="print" href="/sites/default/files/css/css_dzmgVC6fgLmGq0AieoIfY1FrGIT4A75WWQYMVRORmqk.css?delta=6&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
 
     
@@ -167,7 +170,7 @@
       aria-label="Change language, current language is English - en"
           aria-controls="language-list-overlay"
         ><span class="ecl-site-header__language-icon"><span 
-  class="wt-icon--global ecl-icon ecl-icon--m ecl-site-header__icon ecl-icon--global"
+  class="wt-icon-phosphor--globe-simple ecl-icon ecl-icon--m ecl-site-header__icon ecl-icon-phosphor--globe-simple"
   aria-hidden="false"
    title="en" role="img"></span></span>en</a><div class="ecl-site-header__language-container" id="language-list-overlay" hidden data-ecl-language-list-overlay aria-labelledby="ecl-site-header__language-title" role="dialog"><div class="ecl-site-header__language-header"><div
         class="ecl-site-header__language-title"
@@ -310,9 +313,9 @@
   type="submit"
   
 ><span class="ecl-button__container"><span 
-  class="wt-icon--search ecl-icon ecl-icon--m ecl-button__icon ecl-icon--search"
+  class="wt-icon-phosphor--magnifying-glass ecl-icon ecl-icon--m ecl-button__icon ecl-icon-phosphor--magnifying-glass"
   aria-hidden="true"
-   data-ecl-icon></span><span class="ecl-button__label" data-ecl-label="true">Search</span></span></button><input autocomplete="off" data-drupal-selector="form-nbyspttfpg4-wdsla8gnvmtpwbypq8fevjajj8skadi" type="hidden" name="form_build_id" value="form-NBysPTTFpG4_Wdsla8gnvMTpWbyPq8FevJAjj8SkadI" /><input data-drupal-selector="edit-oe-search-search-form" type="hidden" name="form_id" value="oe_search_search_form" /></form>
+   data-ecl-icon></span><span class="ecl-button__label" data-ecl-label="true">Search</span></span></button><input autocomplete="off" data-drupal-selector="form-1hnvnloowb40rre5hcxilumpsjsbfa2imlcuyxptluu" type="hidden" name="form_build_id" value="form-1hnVnLoOWb40rRE5hCXIlUmPSjsbfa2ImlcUYxPTlUU" /><input data-drupal-selector="edit-oe-search-search-form" type="hidden" name="form_id" value="oe_search_search_form" /></form>
   
 </div>
 
@@ -386,6 +389,7 @@
   
 
 
+
 <div
   class="ecl-page-header"
   
@@ -397,7 +401,7 @@
   class="ecl-link ecl-breadcrumb__link"
   
 >Home</a><span 
-  class="wt-icon--corner-arrow ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon--corner-arrow"
+  class="wt-icon-phosphor--caret-right ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon-phosphor--caret-right"
   aria-hidden="true"
    role="presentation"></span></li><li class="ecl-breadcrumb__segment ecl-breadcrumb__current-page" data-ecl-breadcrumb-item="static" aria-current="page"><span>Medical Devices - New regulations</span></li></ol></nav><h1 class="ecl-page-header__title"><span>Medical Devices - New regulations</span></h1></div></div></div>
   </div>
@@ -429,6 +433,7 @@
   <div>
     <div class="navigation-lists-block">
             
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-3"
     
@@ -469,6 +474,7 @@
   class="ecl-link ecl-link--standalone"
    data-untranslated-label="Guidance" data-level="1" data-ecl-title-link
 >Guidance</a></div><div class="ecl-content-block__description">The European Commission provides a range of guidance documents to assist stakeholders in implementing the medical devices regulations.These are…</div></div></article></div></div></div></div></div></div>
+
 </div>
 
 
@@ -482,6 +488,7 @@
     
         
                 
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-2"
     
@@ -555,6 +562,7 @@
   aria-hidden="true"
   ></span></a></div></div></div></div>
 
+
   </div>
 
       </div>
@@ -570,6 +578,7 @@
     
       
                                 
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-4"
     
@@ -731,6 +740,7 @@
    data-ecl-title-link
 >Getting ready for the new medical devices regulations – Factsheets on the main areas of the medical devices sector activities</a></div></div></div></article></div></div></div></div></div></div>
 
+
   </div>
 
       </div>
@@ -746,6 +756,7 @@
     
       
                 
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-2"
     
@@ -826,6 +837,7 @@
    data-ecl-title-link
 >Day 2: 28 March 2023 IMDRF Stakeholder Forum</a></div><div class="ecl-content-block__description"><div></div></div></div></article></div></div></div></div></div></div>
 
+
   </div>
 
       </div>
@@ -841,6 +853,7 @@
     
       
         
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-3"
     
@@ -881,6 +894,7 @@
   class="ecl-link ecl-link--standalone"
    data-ecl-title-link
 >Publications</a></div></div></div></article></div></div></div></div></div></div>
+
 
   </div>
 
@@ -1087,7 +1101,7 @@
 <script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
 <script src="/sites/default/files/js/js__WZuvPr1Jk7xVdbAySr8RRV2lyl0CdrtEzWTdCCIvqY.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjF0OgkAMhC-EcqSmLBPYpNuSbhfk9qJCjI--zXzzgy2VSqVJZMk6NZYeH8RpzgoKZ63CkU07_FEmNZK84hzFjIIeiWrzFfsvfWtWlj1yqp3hDJKVxRQax9Pg7DshfVM8An6MqK7Ti24YwkxqP3pbWO6Xv9XCHmI8wp9iD2BE"></script>
 <script src="https://ec.europa.eu/wel/surveys/wr_survey01/wr_survey.js" defer></script>
-<script src="/sites/default/files/js/js_w5Wz17wq2IkYgkqXV6Qbx7pzML5bYgenUW0Ej9kDAcI.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjF0OgkAMhC-EcqSmLBPYpNuSbhfk9qJCjI--zXzzgy2VSqVJZMk6NZYeH8RpzgoKZ63CkU07_FEmNZK84hzFjIIeiWrzFfsvfWtWlj1yqp3hDJKVxRQax9Pg7DshfVM8An6MqK7Ti24YwkxqP3pbWO6Xv9XCHmI8wp9iD2BE"></script>
+<script src="/sites/default/files/js/js_FSC7-GTZAwg_2aI1pSrYFgX4tlHwtxSY3okm0I6bxZk.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjF0OgkAMhC-EcqSmLBPYpNuSbhfk9qJCjI--zXzzgy2VSqVJZMk6NZYeH8RpzgoKZ63CkU07_FEmNZK84hzFjIIeiWrzFfsvfWtWlj1yqp3hDJKVxRQax9Pg7DshfVM8An6MqK7Ti24YwkxqP3pbWO6Xv9XCHmI8wp9iD2BE"></script>
 <script src="https://webtools.europa.eu/load.js?theme=ec" defer></script>
 
   </body>

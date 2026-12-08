@@ -27,146 +27,149 @@
 <script type="application/json">{"service":"preview","position":"before"}</script>
 <script type="application/ld+json">{
     "@context": "https:\/\/schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
         {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-                "@id": "https:\/\/health.ec.europa.eu\/index_en",
-                "name": "Home"
-            }
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                        "@id": "https:\/\/health.ec.europa.eu\/index_en",
+                        "name": "Home"
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                        "@id": "https:\/\/health.ec.europa.eu\/medical-devices-sector_en",
+                        "name": "Medical Devices - Sector"
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "item": {
+                        "@id": "https:\/\/health.ec.europa.eu\/medical-devices-new-regulations_en",
+                        "name": "New Regulations"
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "item": {
+                        "@id": "https:\/\/health.ec.europa.eu\/medical-devices-sector\/new-regulations\/guidance-mdcg-endorsed-documents-and-other-guidance_en",
+                        "name": "Guidance"
+                    }
+                }
+            ]
         },
         {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-                "@id": "https:\/\/health.ec.europa.eu\/medical-devices-sector_en",
-                "name": "Medical Devices - Sector"
-            }
+            "@context": [
+                "https:\/\/schema.org",
+                "https:\/\/schema.org\/isPartOf"
+            ],
+            "@type": "schema:NewsArticle",
+            "isPartOf": [
+                {
+                    "@type": "DefinedTerm",
+                    "name": "General publications",
+                    "termCode": "PUB_GEN",
+                    "inDefinedTermSet": {
+                        "@type": "DefinedTermSet",
+                        "name": "Resource type",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/resource-type"
+                    },
+                    "@id": "http:\/\/publications.europa.eu\/resource\/authority\/resource-type\/PUB_GEN"
+                }
+            ],
+            "@id": "https:\/\/health.ec.europa.eu\/medical-devices-sector\/new-regulations\/guidance-mdcg-endorsed-documents-and-other-guidance"
         },
         {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-                "@id": "https:\/\/health.ec.europa.eu\/medical-devices-new-regulations_en",
-                "name": "New Regulations"
-            }
-        },
-        {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-                "@id": "https:\/\/health.ec.europa.eu\/medical-devices-sector\/new-regulations\/guidance-mdcg-endorsed-documents-and-other-guidance_en",
-                "name": "Guidance"
-            }
+            "@type": "CreativeWork",
+            "name": "Guidance - MDCG endorsed documents and other guidance",
+            "description": "This page provides a range of documents to assist stakeholders in applying Regulation (EU) 2017\/745 on medical devices (MDR) and Regulation (EU) 2017…",
+            "url": "https:\/\/health.ec.europa.eu\/medical-devices-sector\/new-regulations\/guidance-mdcg-endorsed-documents-and-other-guidance",
+            "about": [
+                {
+                    "@type": "DefinedTerm",
+                    "name": "medical device",
+                    "inDefinedTermSet": {
+                        "@type": "DefinedTermSet",
+                        "name": "Digital Europa Thesaurus",
+                        "alternateName": "DET",
+                        "url": "http:\/\/publications.europa.eu\/resource\/dataset\/det",
+                        "description": "Multilingual thesaurus for digital Europe covering EU policy areas.",
+                        "publisher": {
+                            "@type": "GovernmentOrganization",
+                            "name": "Publications Office of the European Union",
+                            "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
+                        }
+                    },
+                    "@id": "http:\/\/data.europa.eu\/uxp\/3844"
+                }
+            ],
+            "publisher": [
+                {
+                    "@type": [
+                        "GovernmentOrganization",
+                        "DefinedTerm"
+                    ],
+                    "identifier": {
+                        "@type": "PropertyValue",
+                        "propertyID": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
+                        "value": "SANTE",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
+                    },
+                    "name": "Directorate-General for Health and Food Safety",
+                    "alternateName": "DG Health and Food Safety",
+                    "inDefinedTermSet": {
+                        "@type": "DefinedTermSet",
+                        "name": "Corporate body",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
+                        "description": "Authority table for EU corporate bodies and organizations",
+                        "publisher": {
+                            "@type": "GovernmentOrganization",
+                            "name": "Publications Office of the European Union",
+                            "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
+                        }
+                    },
+                    "@id": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
+                }
+            ],
+            "author": [
+                {
+                    "@type": [
+                        "GovernmentOrganization",
+                        "DefinedTerm"
+                    ],
+                    "identifier": {
+                        "@type": "PropertyValue",
+                        "propertyID": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
+                        "value": "SANTE",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
+                    },
+                    "name": "Directorate-General for Health and Food Safety",
+                    "alternateName": "DG Health and Food Safety",
+                    "inDefinedTermSet": {
+                        "@type": "DefinedTermSet",
+                        "name": "Corporate body",
+                        "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
+                        "description": "Authority table for EU corporate bodies and organizations",
+                        "publisher": {
+                            "@type": "GovernmentOrganization",
+                            "name": "Publications Office of the European Union",
+                            "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
+                        }
+                    },
+                    "@id": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
+                }
+            ],
+            "datePublished": "2026-06-18T10:37:09+02:00",
+            "dateModified": "2026-12-07T16:43:46+01:00"
         }
     ]
-}</script>
-<script type="application/ld+json">{
-    "@context": [
-        "https:\/\/schema.org",
-        "https:\/\/schema.org\/isPartOf"
-    ],
-    "@type": "schema:NewsArticle",
-    "isPartOf": [
-        {
-            "@type": "DefinedTerm",
-            "name": "General publications",
-            "termCode": "PUB_GEN",
-            "inDefinedTermSet": {
-                "@type": "DefinedTermSet",
-                "name": "Resource type",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/resource-type"
-            },
-            "@id": "http:\/\/publications.europa.eu\/resource\/authority\/resource-type\/PUB_GEN"
-        }
-    ],
-    "@id": "https:\/\/health.ec.europa.eu\/medical-devices-sector\/new-regulations\/guidance-mdcg-endorsed-documents-and-other-guidance"
-}</script>
-<script type="application/ld+json">{
-    "@context": "https:\/\/schema.org",
-    "@type": "CreativeWork",
-    "name": "Guidance - MDCG endorsed documents and other guidance",
-    "description": "This page provides a range of documents to assist stakeholders in applying Regulation (EU) 2017\/745 on medical devices (MDR) and Regulation (EU) 2017…",
-    "url": "https:\/\/health.ec.europa.eu\/medical-devices-sector\/new-regulations\/guidance-mdcg-endorsed-documents-and-other-guidance",
-    "about": [
-        {
-            "@type": "DefinedTerm",
-            "name": "medical device",
-            "inDefinedTermSet": {
-                "@type": "DefinedTermSet",
-                "name": "Digital Europa Thesaurus",
-                "alternateName": "DET",
-                "url": "http:\/\/publications.europa.eu\/resource\/dataset\/det",
-                "description": "Multilingual thesaurus for digital Europe covering EU policy areas.",
-                "publisher": {
-                    "@type": "GovernmentOrganization",
-                    "name": "Publications Office of the European Union",
-                    "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
-                }
-            },
-            "@id": "http:\/\/data.europa.eu\/uxp\/3844"
-        }
-    ],
-    "publisher": [
-        {
-            "@type": [
-                "GovernmentOrganization",
-                "DefinedTerm"
-            ],
-            "identifier": {
-                "@type": "PropertyValue",
-                "propertyID": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
-                "value": "SANTE",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
-            },
-            "name": "Directorate-General for Health and Food Safety",
-            "alternateName": "DG Health and Food Safety",
-            "inDefinedTermSet": {
-                "@type": "DefinedTermSet",
-                "name": "Corporate body",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
-                "description": "Authority table for EU corporate bodies and organizations",
-                "publisher": {
-                    "@type": "GovernmentOrganization",
-                    "name": "Publications Office of the European Union",
-                    "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
-                }
-            },
-            "@id": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
-        }
-    ],
-    "author": [
-        {
-            "@type": [
-                "GovernmentOrganization",
-                "DefinedTerm"
-            ],
-            "identifier": {
-                "@type": "PropertyValue",
-                "propertyID": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
-                "value": "SANTE",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
-            },
-            "name": "Directorate-General for Health and Food Safety",
-            "alternateName": "DG Health and Food Safety",
-            "inDefinedTermSet": {
-                "@type": "DefinedTermSet",
-                "name": "Corporate body",
-                "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body",
-                "description": "Authority table for EU corporate bodies and organizations",
-                "publisher": {
-                    "@type": "GovernmentOrganization",
-                    "name": "Publications Office of the European Union",
-                    "url": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/PUBL"
-                }
-            },
-            "@id": "http:\/\/publications.europa.eu\/resource\/authority\/corporate-body\/SANTE"
-        }
-    ],
-    "datePublished": "2026-06-18T10:37:09+02:00",
-    "dateModified": "2026-12-07T16:43:46+01:00"
 }</script>
 <link rel="icon" href="/themes/contrib/oe_theme/images/favicons/ec/favicon.ico" type="image/vnd.microsoft.icon" />
 <link rel="alternate" hreflang="en" href="https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en" />
@@ -175,11 +178,11 @@
 
     <title>Guidance - MDCG endorsed documents and other guidance - Public Health</title>
     <link rel="stylesheet" media="all" href="/sites/default/files/css/css_-KiP1qPjVSogCRlWSccAchajg07zYfv0UZBSWZl_Lns.css?delta=0&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="all" href="/sites/default/files/css/css_PWC0ot6ta3cSqYourWYd7HYftQnPztPeu842RMbzVHg.css?delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="print" href="/sites/default/files/css/css_1xgeiFOq9ka3_dBASU83afdD_U_7L4ZFUv1-0oQZKqs.css?delta=2&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="all" href="/sites/default/files/css/css_tOAFFFU1CCc62KA4vTNdGLSzsWxn71E8Fb4sC3X1MAk.css?delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="print" href="/sites/default/files/css/css_FwCh1sVpHfMMQyB7z7Cs1KTmeWNwHRNaBvsqTGEu3DU.css?delta=4&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
-<link rel="stylesheet" media="all" href="/sites/default/files/css/css_PaWnGSS3WerEGgGpQbV4rfZMr9pEGRezqwN1JEIDVhY.css?delta=5&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_G7imOt_FKESwtuKDLvk_CVnfGd9PvGZG_sa-YGNhKhI.css?delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_8s3z89BiykG-lUiDXOD92e-l5ZMt4oJRM3_MzaV4Ulc.css?delta=2&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_YsRTyRj1zXc6vnYRYdmf8x2Wg3UVGObkyooRoWtYhjs.css?delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_ZMvhniLSNzKPcOpHXw6RY119eNxWCLBoXhrvwmORun8.css?delta=4&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_Be1Tbt0tOLiYL52KZXnEWwOEk4auHWp23Xb9mxX-NYI.css?delta=5&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
 <link rel="stylesheet" media="print" href="/sites/default/files/css/css_dzmgVC6fgLmGq0AieoIfY1FrGIT4A75WWQYMVRORmqk.css?delta=6&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBdELST2SRPupgpqQRIq3L125mcUbvGVYxN_kzN2bBEbyioFYeAhPTE-9ZSXdCeVc0TY9CCk9SlIt3rqE-nXkWlNW7s0q7mDbHCNmMny9Dy5k" />
 
     
@@ -232,7 +235,7 @@
       aria-label="Change language, current language is English - en"
           aria-controls="language-list-overlay"
         ><span class="ecl-site-header__language-icon"><span 
-  class="wt-icon--global ecl-icon ecl-icon--m ecl-site-header__icon ecl-icon--global"
+  class="wt-icon-phosphor--globe-simple ecl-icon ecl-icon--m ecl-site-header__icon ecl-icon-phosphor--globe-simple"
   aria-hidden="false"
    title="en" role="img"></span></span>en</a><div class="ecl-site-header__language-container" id="language-list-overlay" hidden data-ecl-language-list-overlay aria-labelledby="ecl-site-header__language-title" role="dialog"><div class="ecl-site-header__language-header"><div
         class="ecl-site-header__language-title"
@@ -375,9 +378,9 @@
   type="submit"
   
 ><span class="ecl-button__container"><span 
-  class="wt-icon--search ecl-icon ecl-icon--m ecl-button__icon ecl-icon--search"
+  class="wt-icon-phosphor--magnifying-glass ecl-icon ecl-icon--m ecl-button__icon ecl-icon-phosphor--magnifying-glass"
   aria-hidden="true"
-   data-ecl-icon></span><span class="ecl-button__label" data-ecl-label="true">Search</span></span></button><input autocomplete="off" data-drupal-selector="form-nbyspttfpg4-wdsla8gnvmtpwbypq8fevjajj8skadi" type="hidden" name="form_build_id" value="form-NBysPTTFpG4_Wdsla8gnvMTpWbyPq8FevJAjj8SkadI" /><input data-drupal-selector="edit-oe-search-search-form" type="hidden" name="form_id" value="oe_search_search_form" /></form>
+   data-ecl-icon></span><span class="ecl-button__label" data-ecl-label="true">Search</span></span></button><input autocomplete="off" data-drupal-selector="form-1hnvnloowb40rre5hcxilumpsjsbfa2imlcuyxptluu" type="hidden" name="form_build_id" value="form-1hnVnLoOWb40rRE5hCXIlUmPSjsbfa2ImlcUYxPTlUU" /><input data-drupal-selector="edit-oe-search-search-form" type="hidden" name="form_id" value="oe_search_search_form" /></form>
   
 </div>
 
@@ -451,6 +454,7 @@
   
 
 
+
 <div
   class="ecl-page-header"
   
@@ -462,7 +466,7 @@
   class="ecl-link ecl-breadcrumb__link"
   
 >Home</a><span 
-  class="wt-icon--corner-arrow ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon--corner-arrow"
+  class="wt-icon-phosphor--caret-right ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon-phosphor--caret-right"
   aria-hidden="true"
    role="presentation"></span></li><li
             class="ecl-breadcrumb__segment ecl-breadcrumb__segment--ellipsis"
@@ -473,21 +477,21 @@
   type="button"
    data-ecl-breadcrumb-ellipsis-button aria-label=""
 >…</button><span 
-  class="wt-icon--corner-arrow ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon--corner-arrow"
+  class="wt-icon-phosphor--caret-right ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon-phosphor--caret-right"
   aria-hidden="true"
    role="presentation"></span></li><li class="ecl-breadcrumb__segment" data-ecl-breadcrumb-item="expandable"><a
   href="/medical-devices-sector_en"
   class="ecl-link ecl-breadcrumb__link"
   
 >Medical Devices - Sector</a><span 
-  class="wt-icon--corner-arrow ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon--corner-arrow"
+  class="wt-icon-phosphor--caret-right ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon-phosphor--caret-right"
   aria-hidden="true"
    role="presentation"></span></li><li class="ecl-breadcrumb__segment" data-ecl-breadcrumb-item="static"><a
   href="https://health.ec.europa.eu/medical-devices-new-regulations_en"
   class="ecl-link ecl-breadcrumb__link"
   
 >New Regulations</a><span 
-  class="wt-icon--corner-arrow ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon--corner-arrow"
+  class="wt-icon-phosphor--caret-right ecl-icon ecl-icon--fluid ecl-breadcrumb__icon ecl-icon-phosphor--caret-right"
   aria-hidden="true"
    role="presentation"></span></li><li class="ecl-breadcrumb__segment ecl-breadcrumb__current-page" data-ecl-breadcrumb-item="static" aria-current="page">Guidance</li></ol></nav><h1 class="ecl-page-header__title"><span>Guidance - MDCG endorsed documents and other guidance</span></h1></div></div></div>
   </div>
@@ -513,21 +517,21 @@
   class="ecl-inpage-navigation oe-theme-ecl-inpage-navigation ecl-u-z-dropdown"
   data-ecl-auto-init="InpageNavigation" data-ecl-auto-initialized="true"
   data-ecl-inpage-navigation="true"
-  aria-labelledby="ecl-inpage-navigation-280943797"
-><div class="ecl-inpage-navigation__title" id="ecl-inpage-navigation-280943797">
+  aria-labelledby="ecl-inpage-navigation-426305297"
+><div class="ecl-inpage-navigation__title" id="ecl-inpage-navigation-426305297">
     Page contents
   </div><div class="ecl-inpage-navigation__body"><div class="ecl-inpage-navigation__trigger-wrapper"><button 
       type="button"
       class="ecl-inpage-navigation__trigger"
-      id="ecl-inpage-navigation-280943797-trigger"
+      id="ecl-inpage-navigation-426305297-trigger"
       data-ecl-inpage-navigation-trigger="true"
       aria-controls="ecl-inpage-navigation-list"
       aria-expanded="false"><span
           class="ecl-inpage-navigation__trigger-current"
           data-ecl-inpage-navigation-trigger-current="true">Page contents</span><span 
-  class="wt-icon--corner-arrow ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-inpage-navigation__trigger-icon ecl-icon--corner-arrow"
+  class="wt-icon-phosphor--caret-down ecl-icon ecl-icon--xs ecl-inpage-navigation__trigger-icon ecl-icon-phosphor--caret-down"
   aria-hidden="false"
-  ></span></button></div><ul class="ecl-inpage-navigation__list" data-ecl-inpage-navigation-list="true" id="ecl-inpage-navigation-280943797-list"></ul></div></nav>
+  ></span></button></div><ul class="ecl-inpage-navigation__list" data-ecl-inpage-navigation-list="true" id="ecl-inpage-navigation-426305297-list"></ul></div></nav>
 
 
               </div>
@@ -567,6 +571,7 @@
     
         
                 
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-2"
     
@@ -640,6 +645,7 @@
   aria-hidden="true"
   ></span></a></div></div></div></div>
 
+
   </div>
 
       </div>
@@ -656,6 +662,7 @@
     
       
         
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-3"
     
@@ -697,6 +704,7 @@
    data-ecl-title-link
 >Publications</a></div></div></div></article></div></div></div></div></div></div>
 
+
   </div>
 
       </div>
@@ -719,6 +727,7 @@
     
       <div class="navigation-lists-block">
         
+
 <div
   class="ecl-layout-wrapper ecl-layout-wrapper--col-3"
     
@@ -747,6 +756,7 @@
   class="ecl-link ecl-link--standalone"
    data-untranslated-label="PMSV&#x20;reporting&#x20;forms" data-level="1" data-ecl-title-link
 >PMSV reporting forms</a></div><div class="ecl-content-block__description">PMSV reporting forms</div></div></article></div></div></div></div></div></div>
+
 </div>
 
   </div>
@@ -937,7 +947,7 @@
 <script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
 <script src="/sites/default/files/js/js__WZuvPr1Jk7xVdbAySr8RRV2lyl0CdrtEzWTdCCIvqY.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjEsOwyAMRC-UliMhl4yIJWNHYEhz-37SLLLszvNmnrGl0mLp4iysuZMEHIjSworolbQJOZtO-GMc1aLwwE_yBQUBKbZeB_Yr_d6kJLtzapeOdaWMqDQ4H38rig2SyXDqT0d9y7GN_KEbHm4mLcy1ryT3M99aoepiNKO-AH1WY5k"></script>
 <script src="https://ec.europa.eu/wel/surveys/wr_survey01/wr_survey.js" defer></script>
-<script src="/sites/default/files/js/js_aFQM1G-cduWA3dAj0xbxjh7Cl2r9fElIvNNrfK7ZKcI.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjEsOwyAMRC-UliMhl4yIJWNHYEhz-37SLLLszvNmnrGl0mLp4iysuZMEHIjSworolbQJOZtO-GMc1aLwwE_yBQUBKbZeB_Yr_d6kJLtzapeOdaWMqDQ4H38rig2SyXDqT0d9y7GN_KEbHm4mLcy1ryT3M99aoepiNKO-AH1WY5k"></script>
+<script src="/sites/default/files/js/js_7PbUoyi2OUv1PZ0hiX1uWD5WVTFIq_NpTLdrVUk0SqE.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjEsOwyAMRC-UliMhl4yIJWNHYEhz-37SLLLszvNmnrGl0mLp4iysuZMEHIjSworolbQJOZtO-GMc1aLwwE_yBQUBKbZeB_Yr_d6kJLtzapeOdaWMqDQ4H38rig2SyXDqT0d9y7GN_KEbHm4mLcy1ryT3M99aoepiNKO-AH1WY5k"></script>
 <script src="https://webtools.europa.eu/load.js?theme=ec" defer></script>
 
   </body>
