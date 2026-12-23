@@ -354,6 +354,9 @@ EUDAMED Information Centre
 Reference
 Title
 Publication
+MDCG 2026-8
+MDCG Position Paper: How to handle device registrations in Eudamed where functionalities are not yet available
+December 2026
 MDCG 2026-4 rev.1
 MDCG Position Paper: Management of SS(C)P in EUDAMED after mandatory use
 October 2026
@@ -878,7 +881,11 @@ January 2018
 
 Latest updates
 
-News article, News announcement
+News announcement, News article
+22 December 2026
+New MDCG Position Paper 2026-8 on how to handle device registrations in Eudamed where functionalities are not yet available
+1 min read
+News announcement, News article
 7 December 2026
 New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027
 1 min read
@@ -889,10 +896,6 @@ New guidance document MDCG 2026-7 on Technical Documentation Assessment Report a
 News announcement
 13 November 2026
 Watch it back! Webinar on pilot coordinated assessment for medical devices
-1 min read
-News announcement
-11 November 2026
-EU-Singapore: Working arrangement signed for greater collaboration on public health
 1 min read
 See all
 
@@ -960,7 +963,7 @@ Legal notice
 Accessibility
 
 
-{"utility":"analytics","siteID":"f573665d-3da7-4fad-8552-baccf7ee0b46","sitePath":["health.ec.europa.eu"],"instance":"ec","dimensions":[{"id":3,"value":"Page"},{"id":4,"value":"medical-device"},{"id":5,"value":"Directorate-General-for-Health-and-Food-Safety"},{"id":6,"value":"Guidance - MDCG endorsed documents and other guidance"},{"id":7,"value":"862a13f5-90c2-4262-b9db-80364b647731"},{"id":8,"value":"EC - STANDARDISED"},{"id":9,"value":"health-policy"},{"id":10,"value":"Default landing page"},{"id":12,"value":"1119"},{"id":30,"value":"3woa14-node-1095"}]}
+{"utility":"analytics","siteID":"f573665d-3da7-4fad-8552-baccf7ee0b46","sitePath":["health.ec.europa.eu"],"instance":"ec","dimensions":[{"id":3,"value":"Page"},{"id":4,"value":"medical-device"},{"id":5,"value":"Directorate-General-for-Health-and-Food-Safety"},{"id":6,"value":"Guidance - MDCG endorsed documents and other guidance"},{"id":7,"value":"862a13f5-90c2-4262-b9db-80364b647731"},{"id":8,"value":"EC - STANDARDISED"},{"id":9,"value":"health-policy"},{"id":10,"value":"Default landing page"},{"id":12,"value":"1126"},{"id":30,"value":"3woa14-node-1095"}]}
 
 {"utility":"cck"}
 
